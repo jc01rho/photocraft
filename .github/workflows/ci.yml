@@ -291,3 +291,4 @@ jobs:
         with:
           name: fuzz-${{ matrix.target.crate }}-${{ matrix.target.name }}
           path: crates/${{ matrix.target.crate }}/fuzz/artifacts
+          retention-days: 7

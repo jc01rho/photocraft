@@ -79,7 +79,7 @@ jobs:
             target/perf/*.json
             target/perf/summary.md
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
 
       - name: Upload baseline
         if: always() && inputs.update_baseline
@@ -88,4 +88,4 @@ jobs:
           name: perf-baseline
           path: perf/baseline.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
